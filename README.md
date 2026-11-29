@@ -1,6 +1,6 @@
 # 🗄️ Laboratorio de Bases de Datos Relacionales & SQL Multi-Lenguaje
 
-Repositorio de prácticas, pruebas de concepto y ejercicios integradores basados en los fundamentos de **Bases de Datos Relacionales**[cite: 2, 23]. El objetivo es implementar operaciones **CRUD**, consultas avanzadas y gestión transaccional conectando distintos lenguajes de programación a un mismo motor relacional (MySQL / MariaDB / SQLite).
+Repositorio de prácticas, pruebas de concepto y ejercicios integradores basados en los fundamentos de **Bases de Datos Relacionales**. El objetivo es implementar operaciones **CRUD**, consultas avanzadas y gestión transaccional conectando distintos lenguajes de programación a un mismo motor relacional (MySQL / MariaDB / SQLite).
 
 ---
 
@@ -8,15 +8,15 @@ Repositorio de prácticas, pruebas de concepto y ejercicios integradores basados
 
 El desarrollo de las pruebas sigue una progresión desde el diseño estructural hasta la explotación avanzada de datos:
 
-* **1. Fundamentos y Entorno (SGBD):** Diferencia entre dato e información, arquitectura cliente-servidor y gestión local (XAMPP / MySQL Workbench)[cite: 2, 3].
-* **2. Modelado Conceptual (DER):** Identificación de entidades, atributos, cardinalidad y relaciones en Diagramas Entidad-Relación[cite: 6, 7].
-* **3. Modelo Relacional e Integridad:** Estructura tabular, definición de Claves Primarias (`PK`), Foráneas (`FK`), Candidatas y reglas de integridad referencial y de dominio[cite: 9].
-* **4. Diseño y Normalización:** Aplicación de Formas Normales (**1FN, 2FN, 3FN**) para eliminar redundancias y criterios de desnormalización controlada[cite: 13, 14, 15].
+* **1. Fundamentos y Entorno (SGBD):** Diferencia entre dato e información, arquitectura cliente-servidor y gestión local (XAMPP / MySQL Workbench).
+* **2. Modelado Conceptual (DER):** Identificación de entidades, atributos, cardinalidad y relaciones en Diagramas Entidad-Relación.
+* **3. Modelo Relacional e Integridad:** Estructura tabular, definición de Claves Primarias (`PK`), Foráneas (`FK`), Candidatas y reglas de integridad referencial y de dominio.
+* **4. Diseño y Normalización:** Aplicación de Formas Normales (**1FN, 2FN, 3FN**) para eliminar redundancias y criterios de desnormalización controlada.
 * **5. Lenguaje SQL (DDL, DML y Consultas Avanzadas):**
-  * **CRUD Completo:** `CREATE / INSERT`, `READ / SELECT`, `UPDATE`, `DELETE` con operadores lógicos y filtros compuestos[cite: 24, 25].
-  * **Agregación y Agrupamiento:** `COUNT`, `SUM`, `AVG`, `MAX`, `MIN`, `GROUP BY` y `HAVING`[cite: 24, 25].
-  * **Consultas Multitabla y Reutilización:** `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, Subconsultas (`WHERE` / `FROM` / correlacionadas) y Vistas (`CREATE VIEW`)[cite: 26, 27].
-* **6. Administración, Transacciones y Seguridad:** Gestión de usuarios/permisos, control de concurrencia, propiedades **ACID** (`COMMIT`, `ROLLBACK`) y prevención de inyección SQL (Consultas Parametrizadas)[cite: 5].
+  * **CRUD Completo:** `CREATE / INSERT`, `READ / SELECT`, `UPDATE`, `DELETE` con operadores lógicos y filtros compuestos.
+  * **Agregación y Agrupamiento:** `COUNT`, `SUM`, `AVG`, `MAX`, `MIN`, `GROUP BY` y `HAVING`.
+  * **Consultas Multitabla y Reutilización:** `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, Subconsultas (`WHERE` / `FROM` / correlacionadas) y Vistas (`CREATE VIEW`).
+* **6. Administración, Transacciones y Seguridad:** Gestión de usuarios/permisos, control de concurrencia, propiedades **ACID** (`COMMIT`, `ROLLBACK`) y prevención de inyección SQL (Consultas Parametrizadas).
 
 ---
 
@@ -26,7 +26,7 @@ Cada carpeta implementa el mismo esquema normalizado (3FN) y ejecuta la misma ba
 
 | Lenguaje | Librería / Driver / ORM | Enfoque de la Prueba |
 | :--- | :--- | :--- |
-| **SQL Puro** | MySQL / MariaDB | Scripts base (`schema.sql`, `seed.sql`, `queries.sql`, `views.sql`)[cite: 23, 26]. |
+| **SQL Puro** | MySQL / MariaDB | Scripts base (`schema.sql`, `seed.sql`, `queries.sql`, `views.sql`). |
 | **Python** | `mysql-connector` / `SQLAlchemy` | Automatización de cargas masivas, manejo de transacciones y consultas parametrizadas. |
 | **Java** | `JDBC` / `JPA (Hibernate)` | Mapeo objeto-relacional, repositorios y ejecución de `JOINs` complejos. |
 | **TypeScript / JS** | `mysql2` / `Prisma` | API REST básica con endpoints CRUD y validación de integridad referencial. |
